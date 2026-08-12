@@ -1,0 +1,33 @@
+<svg width="320" height="72" viewBox="0 0 320 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Northstar Banking</title>
+  <defs>
+    <linearGradient id="lk-shield" x1="8" y1="6" x2="62" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163B67"/>
+      <stop offset="1" stop-color="#07192F"/>
+    </linearGradient>
+    <linearGradient id="lk-gold" x1="20" y1="15" x2="52" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE2A0"/>
+      <stop offset="0.5" stop-color="#D9A84C"/>
+      <stop offset="1" stop-color="#A86E1E"/>
+    </linearGradient>
+    <linearGradient id="lk-teal" x1="16" y1="18" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49C9C0"/>
+      <stop offset="1" stop-color="#167E88"/>
+    </linearGradient>
+    <filter id="lk-shadow" x="0" y="2" width="72" height="72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#051326" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <g filter="url(#lk-shadow)">
+    <path d="M36 4L62 13.5V33C62 49.5 51.5 61.5 36 68C20.5 61.5 10 49.5 10 33V13.5L36 4Z" fill="url(#lk-shield)"/>
+    <path d="M36 4L62 13.5V33C62 49.5 51.5 61.5 36 68C20.5 61.5 10 49.5 10 33V13.5L36 4Z" stroke="#84D7D0" stroke-opacity="0.2" stroke-width="1"/>
+    <path d="M36 15C24.4 15 15 24.4 15 36C15 47.6 24.4 57 36 57C47.6 57 57 47.6 57 36C57 24.4 47.6 15 36 15ZM36 18.5C45.7 18.5 53.5 26.3 53.5 36C53.5 45.7 45.7 53.5 36 53.5C26.3 53.5 18.5 45.7 18.5 36C18.5 26.3 26.3 18.5 36 18.5Z" fill="url(#lk-teal)"/>
+    <path d="M36 18L39 32.8L54 36L39 39.2L36 54L33 39.2L18 36L33 32.8L36 18Z" fill="url(#lk-gold)"/>
+    <path d="M36 23L38.4 33.6L49 36L38.4 38.4L36 49L33.6 38.4L23 36L33.6 33.6L36 23Z" fill="#FFF1C8" fill-opacity="0.92"/>
+    <circle cx="36" cy="36" r="2.5" fill="#0A2440"/>
+    <circle cx="36" cy="36" r="1.2" fill="#FFDEA0"/>
+  </g>
+  <text x="82" y="34" font-family="'DM Sans', 'Space Grotesk', system-ui, sans-serif" font-weight="700" font-size="22" letter-spacing="-0.5" fill="#FFFFFF">northstar</text>
+  <text x="82" y="54" font-family="'DM Sans', 'Space Grotesk', system-ui, sans-serif" font-weight="400" font-size="13" letter-spacing="3" fill="#49C9C0">BANKING</text>
+  <line x1="78" y1="14" x2="78" y2="60" stroke="#49C9C0" stroke-opacity="0.3" stroke-width="1"/>
+</svg>

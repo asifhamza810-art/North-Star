@@ -1,0 +1,247 @@
+{
+  "customers": [
+    {
+      "id": "cust_001",
+      "name": "Ahmed Khan",
+      "email": "ahmed@gmail.com",
+      "accountNumber": "ACC-1001",
+      "balance": 250000,
+      "status": "active"
+    },
+    {
+      "id": "cust_002",
+      "name": "Fatima Zahra",
+      "email": "fatima@gmail.com",
+      "accountNumber": "ACC-1002",
+      "balance": 880000,
+      "status": "active"
+    },
+    {
+      "id": "cust_003",
+      "name": "Muhammad Bilal",
+      "email": "bilal@gmail.com",
+      "accountNumber": "ACC-1003",
+      "balance": 120000,
+      "status": "active"
+    },
+    {
+      "name": "Hamza Asif",
+      "email": "jj@gmail.com",
+      "password": "12345678",
+      "initialBalance": 0,
+      "status": "active",
+      "id": "p92vgk_EKm0",
+      "accountNumber": "ACC-5250",
+      "balance": 10
+    },
+    {
+      "name": "hamza",
+      "email": "r@gmail.com",
+      "password": "12345678",
+      "initialBalance": 0,
+      "status": "active",
+      "id": "a1mQNLFdzK0",
+      "accountNumber": "ACC-5622",
+      "balance": 0
+    },
+    {
+      "name": "hamza Asif",
+      "email": "s@gmail.com",
+      "password": "12345678",
+      "initialBalance": 0,
+      "status": "active",
+      "id": "lvosmUUONmU",
+      "accountNumber": "ACC-8699",
+      "balance": 10000
+    },
+    {
+      "name": "hamza",
+      "email": "s@gmail.com",
+      "password": "12345678",
+      "initialBalance": "4000000000",
+      "id": "8gWR1w96wyU",
+      "accountNumber": "ACC-9622",
+      "balance": 4000000000,
+      "status": "active"
+    },
+    {
+      "name": "oppp",
+      "email": "q@gmail.com",
+      "password": "12345678",
+      "initialBalance": 0,
+      "status": "active",
+      "id": "iRKVwiiLz5o",
+      "accountNumber": "ACC-9249",
+      "balance": 0
+    },
+    {
+      "name": "jamal",
+      "email": "ls@gmail.com",
+      "password": "12345678",
+      "initialBalance": 0,
+      "status": "active",
+      "id": "RR6RquEOBgM",
+      "accountNumber": "ACC-4076",
+      "balance": 900
+    }
+  ],
+  "employees": [
+    {
+      "id": "emp_001",
+      "name": "Ali Raza",
+      "email": "ali@bank.com",
+      "salary": 60000,
+      "role": "employee",
+      "status": "active"
+    },
+    {
+      "id": "emp_002",
+      "name": "Sara Ahmed",
+      "email": "sara@bank.com",
+      "salary": 65000,
+      "role": "employee",
+      "status": "active"
+    },
+    {
+      "name": "jamal ahmed",
+      "email": "jamal@gmail.com",
+      "salary": 100000,
+      "role": "manager",
+      "status": "active",
+      "id": "P_fjSuLzK7g"
+    }
+  ],
+  "managers": [
+    {
+      "id": "mgr_001",
+      "name": "Usman Malik",
+      "email": "manager@bank.com",
+      "role": "manager"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn_001",
+      "customerId": "cust_001",
+      "type": "deposit",
+      "amount": 50000,
+      "status": "approved",
+      "date": "2026-02-20"
+    },
+    {
+      "id": "txn_002",
+      "customerId": "cust_001",
+      "type": "withdraw",
+      "amount": 20000,
+      "status": "rejected",
+      "date": "2026-02-21"
+    },
+    {
+      "id": "txn_003",
+      "customerId": "cust_002",
+      "type": "deposit",
+      "amount": 100000,
+      "status": "approved",
+      "date": "2026-02-22"
+    },
+    {
+      "id": "txn_004",
+      "customerId": "cust_003",
+      "type": "donation",
+      "amount": 5000,
+      "status": "rejected",
+      "date": "2026-02-23"
+    },
+    {
+      "customerId": "p92vgk_EKm0",
+      "type": "donation",
+      "amount": 100000,
+      "id": "jQEvotbs0LY",
+      "status": "rejected",
+      "date": "2026-08-09"
+    },
+    {
+      "customerId": "p92vgk_EKm0",
+      "type": "withdraw",
+      "amount": 2000,
+      "id": "8Zx9OCPMnQ4",
+      "status": "rejected",
+      "date": "2026-08-09"
+    },
+    {
+      "customerId": "lvosmUUONmU",
+      "type": "donation",
+      "amount": 90000,
+      "id": "JDOVIYaic08",
+      "status": "approved",
+      "date": "2026-08-09"
+    },
+    {
+      "customerId": "lvosmUUONmU",
+      "type": "deposit",
+      "amount": 100000,
+      "id": "wuUM--p3iZQ",
+      "status": "approved",
+      "date": "2026-08-09"
+    }
+  ],
+  "loans": [
+    {
+      "id": "loan_001",
+      "customerId": "cust_001",
+      "amount": 800000,
+      "purpose": "Business Expansion",
+      "duration": "12 months",
+      "status": "approved",
+      "approvedBy": "employee",
+      "approvedById": "emp_001"
+    },
+    {
+      "id": "loan_002",
+      "customerId": "cust_001",
+      "amount": 1500000,
+      "purpose": "Property Purchase",
+      "duration": "24 months",
+      "status": "pending",
+      "approvedBy": null,
+      "approvedById": null
+    },
+    {
+      "id": "loan_003",
+      "customerId": "cust_002",
+      "amount": 400000,
+      "purpose": "Vehicle Financing",
+      "duration": "18 months",
+      "status": "approved",
+      "approvedBy": "employee",
+      "approvedById": "emp_001"
+    },
+    {
+      "customerId": "p92vgk_EKm0",
+      "amount": 10,
+      "purpose": "eating",
+      "duration": "6 months",
+      "notes": "No thanks",
+      "id": "8PFv6_WTSDE",
+      "status": "approved",
+      "approvedBy": "employee",
+      "approvedById": "emp_001"
+    },
+    {
+      "customerId": "RR6RquEOBgM",
+      "amount": 900,
+      "purpose": "eating",
+      "duration": "6 months",
+      "notes": "ooo",
+      "id": "VsXo9gaF_Zs",
+      "status": "approved",
+      "approvedBy": "employee",
+      "approvedById": "emp_001"
+    }
+  ],
+  "bankSummary": {
+    "totalBalance": 850000,
+    "totalLoansIssued": 1200910
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,32 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Northstar Banking mark</title>
+  <desc id="desc">A navy shield with a teal compass ring and gold north star.</desc>
+  <defs>
+    <linearGradient id="shield" x1="18" y1="12" x2="110" y2="118" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#163B67"/>
+      <stop offset="1" stop-color="#07192F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="36" y1="27" x2="92" y2="102" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE2A0"/>
+      <stop offset="0.5" stop-color="#D9A84C"/>
+      <stop offset="1" stop-color="#A86E1E"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="30" y1="32" x2="96" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#49C9C0"/>
+      <stop offset="1" stop-color="#167E88"/>
+    </linearGradient>
+    <filter id="shadow" x="7" y="8" width="114" height="118" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#051326" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M64 8L108 24V58C108 87 90 108 64 120C38 108 20 87 20 58V24L64 8Z" fill="url(#shield)"/>
+    <path d="M64 12L104 27V58C104 84 88.2 103.7 64 115.2C39.8 103.7 24 84 24 58V27L64 12Z" stroke="#84D7D0" stroke-opacity="0.22" stroke-width="1.5"/>
+    <path d="M64 27C43.6 27 27 43.6 27 64C27 84.4 43.6 101 64 101C84.4 101 101 84.4 101 64C101 43.6 84.4 27 64 27ZM64 33C81.1 33 95 46.9 95 64C95 81.1 81.1 95 64 95C46.9 95 33 81.1 33 64C33 46.9 46.9 33 64 33Z" fill="url(#teal)"/>
+    <circle cx="64" cy="64" r="27" stroke="#8ED8D3" stroke-opacity="0.25" stroke-width="1.5"/>
+    <path d="M64 32L69.3 58.7L96 64L69.3 69.3L64 96L58.7 69.3L32 64L58.7 58.7L64 32Z" fill="url(#gold)"/>
+    <path d="M64 42L67.8 60.2L86 64L67.8 67.8L64 86L60.2 67.8L42 64L60.2 60.2L64 42Z" fill="#FFF1C8" fill-opacity="0.94"/>
+    <circle cx="64" cy="64" r="4" fill="#0A2440"/>
+    <circle cx="64" cy="64" r="2" fill="#FFDEA0"/>
+  </g>
+</svg>
